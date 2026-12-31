@@ -13,7 +13,7 @@ Small command line tools I built while learning Python for security.
 Requires Python 3 and the `requests` library:
 
 ```
-pip install requests
+pip install -r requirements.txt
 ```
 
 # Usage
